@@ -1,6 +1,6 @@
 {
- "sub": "Feed de noviembre y diciembre. Siete publicaciones en la parrilla real de Instagram; toque cualquiera para abrirla.",
- "descripcion": "Las siete publicaciones del feed de noviembre y diciembre, montadas en la parrilla real de Instagram, con su caption y su fecha sugerida.",
+ "sub": "Feed de noviembre y diciembre. Diecisiete publicaciones en la parrilla real de Instagram; toque cualquiera para abrirla.",
+ "descripcion": "Las diecisiete publicaciones del feed de noviembre y diciembre, montadas en la parrilla real de Instagram, con su caption, su traducción y su fecha sugerida de publicación.",
  "highlights": [
   [
    "servicios",
@@ -22,6 +22,101 @@
  "pie": "\n📍 Choloma, Cortés, Honduras\n📞 +504 2617-8899\n✉️ sales@agenciajehandal.hn\n🌐 agenciajehandal.com",
  "posts": [
   {
+   "clave": "anionuevo",
+   "titulo": "Feliz Año Nuevo",
+   "meta": "Saludo · fin de año",
+   "dia": "31 dic",
+   "fuente": "anionuevo.jpg",
+   "caption": "HAPPY NEW YEAR 2027\nA new year of production begins, and we are ready for it with machines, genuine parts and service. Here for every plant in Central America and the Caribbean, as we have been since 1948. 🎊\n👉 Thank you for 2026. See you on the line.",
+   "traduccion": "FELIZ AÑO NUEVO 2027\nComienza un nuevo año de producción, y estamos listos con máquinas, repuestos genuinos y servicio. Aquí para cada planta de Centroamérica y el Caribe, como desde 1948. 🎊\n👉 Gracias por el 2026. Nos vemos en la línea."
+  },
+  {
+   "clave": "ricoma",
+   "titulo": "Swift 2",
+   "meta": "Ricoma · video 1:10",
+   "dia": "28 dic",
+   "video": "video/ricoma.mp4",
+   "fuente": "cov_ricoma.jpg",
+   "caption": "RICOMA SWIFT 2\nSingle-head, 15-needle commercial embroidery machine with a 10.1-inch high-definition colour touchscreen. 1,350 stitches per minute over a 22 × 14.9 in field, magnetic encoder thread-break detection and RGB lighting on every needle. 🧵\n👉 Ask about this machine. Write to us.",
+   "traduccion": "RICOMA SWIFT 2\nBordadora comercial de un cabezal y 15 agujas, con panel táctil a color de 10.1 pulgadas. 1,350 puntadas por minuto sobre un área de 22 × 14.9 pulgadas, detección de rotura de hilo por codificador magnético e iluminación RGB en cada aguja. 🧵\n👉 Pregunta por esta máquina. Escríbenos."
+  },
+  {
+   "clave": "navidad",
+   "titulo": "Feliz Navidad",
+   "meta": "Saludo · Nochebuena",
+   "dia": "24 dic",
+   "fuente": "navidad.jpg",
+   "caption": "MERRY CHRISTMAS\nThank you for trusting us with the equipment that keeps your plant running through another year. May these days bring rest with your families, and may 2027 find your lines running strong. 🎄\n👉 From all of us at Agencia J. E. Handal.",
+   "traduccion": "FELIZ NAVIDAD\nGracias por confiarnos el equipo que mantiene su planta andando un año más. Que estos días le traigan descanso con los suyos, y que el 2027 encuentre sus líneas con fuerza. 🎄\n👉 De parte de todos en Agencia J. E. Handal."
+  },
+  {
+   "clave": "macpi",
+   "titulo": "MACPI 321.25",
+   "meta": "Macpi · video 1:08",
+   "dia": "21 dic",
+   "video": "video/macpi.mp4",
+   "fuente": "cov_macpi.jpg",
+   "caption": "MACPI 321.25\nSteaming and blowing electropneumatic unit for finishing trousers and skirts without pleats, with a 2.2 kW fan. Automatic waist and leg-length sizing, adjustable steam, hot or cold air, and a touch screen with production counter. 👔\n👉 Ask about this machine. Write to us.",
+   "traduccion": "MACPI 321.25\nUnidad electroneumática de vapor y soplado para el acabado de pantalones y faldas sin pliegues. Medida automática de cintura y de largo de pierna, caudal de vapor ajustable, aire caliente o frío desde un ventilador de 2.2 kW, y pantalla táctil con contador de producción. 👔\n👉 Pregunta por esta máquina. Escríbenos."
+  },
+  {
+   "clave": "kansai",
+   "titulo": "DFB1404PMD",
+   "meta": "Kansai Special · 4 agujas",
+   "dia": "18 dic",
+   "fuente": "kansai.jpg",
+   "caption": "KANSAI SPECIAL DFB1404PMD\n4-needle flatbed double chainstitch machine for attaching elastic, fitted with a gear puller. The MD-1 device keeps the elastic feeding steady. Up to 4,500 rpm, 10 mm presser foot lift and stitch length from 8 to 14 per inch. 🧵\n👉 Ask about this machine. Write to us.",
+   "traduccion": "KANSAI SPECIAL DFB1404PMD\nMáquina de cama plana y doble cadeneta de 4 agujas para pegar elástico, con halador de engranaje. El dispositivo MD-1 mantiene parejo el avance del elástico. Hasta 4,500 rpm, 10 mm de levante del prensatelas y puntada de 8 a 14 por pulgada. 🧵\n👉 Pregunta por esta máquina. Escríbenos."
+  },
+  {
+   "clave": "hashima",
+   "titulo": "HN-880C",
+   "meta": "Hashima · video 1:08",
+   "dia": "16 dic",
+   "video": "video/hashima.mp4",
+   "fuente": "cov_hashima.jpg",
+   "caption": "HASHIMA HN-880C\nConveyor needle detector that finds a ferrous sphere as small as 0.8 mm across a 600 mm detection width. 120 mm detection height, 7-inch colour panel with exportable history, and a Super Fine Mode that slows the belt to avoid false alarms. 🪡\n👉 Ask about this machine. Write to us.",
+   "traduccion": "HASHIMA HN-880C\nDetector de aguja de banda que halla una esfera ferrosa de apenas 0.8 mm en un ancho de 600 mm. Altura de detección de 120 mm, panel a color de 7 pulgadas con historial exportable, y un Super Fine Mode que baja la velocidad de la banda para evitar falsas alarmas. 🪡\n👉 Pregunta por esta máquina. Escríbenos."
+  },
+  {
+   "clave": "seiko",
+   "titulo": "LDA Series",
+   "meta": "Seiko · doble cadeneta",
+   "dia": "14 dic",
+   "fuente": "seiko.jpg",
+   "caption": "SEIKO LDA SERIES\nHigh-speed, feed-off-the-arm, drop feed, double chain stitch machines for light to heavy materials. Up to 6,500 s.p.m. Two needle, in a light (LDA-L26-1) or heavy (LDA-T26-1) build, for shirts, jeans, pants, uniforms, overalls and tubular work. 🧵\n👉 Ask about this machine. Write to us.",
+   "traduccion": "SEIKO LDA SERIES\nMáquinas de doble cadeneta de alta velocidad, de brazo libre y arrastre inferior, para materiales ligeros y pesados. Hasta 6,500 p.p.m. De dos agujas, en versión ligera (LDA-L26-1) o pesada (LDA-T26-1), para camisas, jeans, pantalones, uniformes, overoles y prendas tubulares. 🧵\n👉 Pregunta por esta máquina. Escríbenos."
+  },
+  {
+   "clave": "eastman",
+   "titulo": "Brute 627X",
+   "meta": "Eastman · video 1:08",
+   "dia": "11 dic",
+   "video": "video/eastman.mp4",
+   "fuente": "cov_eastman.jpg",
+   "caption": "EASTMAN BRUTE 627X\nStraight knife built to cut the toughest flexible materials and taller lays, with up to 2.2 hp of power. Nearly twice the horsepower of the standard Blue Streak II. Blades from 5 to 13 in and cutting capacity up to 11.5 in. ✂️\n👉 Ask about this machine. Write to us.",
+   "traduccion": "EASTMAN BRUTE 627X\nCortadora vertical hecha para cortar las telas más duras y tendidos más altos, con hasta 2.2 hp. Casi el doble de potencia que la Blue Streak II estándar. Cuchillas de 5 a 13 pulgadas y capacidad de corte de hasta 11.5 pulgadas. ✂️\n👉 Pregunta por esta máquina. Escríbenos."
+  },
+  {
+   "clave": "pegasusm922",
+   "titulo": "M922-A-02",
+   "meta": "Pegasus · overlock",
+   "dia": "9 dic",
+   "fuente": "pegasusm922.jpg",
+   "caption": "PEGASUS M922-A-02\nOverlock and safety stitch machine, fully automatic at 6,000 sti/min for light to medium fabrics. Two needles, four threads, 5 mm needle space, push-button stitch length and the TK tape cutter. 🧵\n👉 Ask about this machine. Write to us.",
+   "traduccion": "PEGASUS M922-A-02\nMáquina overlock y de puntada de seguridad, totalmente automática a 6,000 puntadas por minuto, para telas ligeras y medianas. Dos agujas, cuatro hilos, 5 mm entre agujas, largo de puntada por botón y cortacinta TK. 🧵\n👉 Pregunta por esta máquina. Escríbenos."
+  },
+  {
+   "clave": "juki9000",
+   "titulo": "DDL-9000C",
+   "meta": "Juki · video 1:08",
+   "dia": "7 dic",
+   "video": "video/juki9000.mp4",
+   "fuente": "cov_juki9000.jpg",
+   "caption": "JUKI DDL-9000C\nDirect-drive, high-speed lockstitch sewing system with automatic thread trimmer, built around a digital feed. Needle thread tension and presser foot pressure set from the panel, remaining thread cut to 3 mm or less, up to 5,000 sti/min. 🧵\n👉 Ask about this machine. Write to us.",
+   "traduccion": "JUKI DDL-9000C\nSistema de costura de pespunte de alta velocidad, con transmisión directa y cortahilos automático, armado sobre un avance digital. La tensión del hilo de aguja y la presión del prensatelas se fijan desde el panel, el hilo sobrante queda en 3 mm o menos, y llega a 5,000 puntadas por minuto. 🧵\n👉 Pregunta por esta máquina. Escríbenos."
+  },
+  {
    "clave": "servicios",
    "titulo": "Nuestros Servicios",
    "meta": "Carrusel · 5 láminas",
@@ -33,7 +128,8 @@
     "s3.jpg",
     "s4.jpg"
    ],
-   "caption": "OUR SERVICES\nWe don't just sell the machine. Our own technicians install it and advise you on the equipment your line needs. Preventive maintenance with genuine parts, hands-on training, and garment construction analyzed operation by operation. 🛠️\n👉 Swipe to see all four. Which one do you need? Write to us."
+   "caption": "OUR SERVICES\nWe don't just sell the machine. Our own technicians install it and advise you on the equipment your line needs. Preventive maintenance with genuine parts, hands-on training, and garment construction analyzed operation by operation. 🛠️\n👉 Swipe to see all four. Which one do you need? Write to us.",
+   "traduccion": "NUESTROS SERVICIOS\nNo vendemos solo la máquina. Nuestros propios técnicos la instalan y le asesoran sobre el equipo que su línea necesita. Mantenimiento preventivo con repuestos genuinos, capacitación en planta, y construcción de prenda analizada operación por operación. 🛠️\n👉 Desliza para ver los cuatro. ¿Cuál necesitas? Escríbenos."
   },
   {
    "clave": "morgan",
@@ -41,35 +137,44 @@
    "meta": "Morgan Tecnica · video 1:48",
    "dia": "2 dic",
    "caption": "MORGAN TECNICA REX PRO 50/70/90\nAdvanced solutions for the cutting room, designed for superior performance. Up to 9 cm compressed ply, cutting speed up to 65 m/min and up to 50% energy savings compared with traditional technologies. ✂️\n👉 Ask about this machine. Write to us.",
-   "video": "video/morgan.mp4"
+   "video": "video/morgan.mp4",
+   "publicado": true,
+   "traduccion": "MORGAN TECNICA REX PRO 50/70/90\nSoluciones avanzadas para la sala de corte, diseñadas para un rendimiento superior. Hasta 9 cm de tendido comprimido, velocidad de corte de hasta 65 m/min y hasta 50% de ahorro energético frente a las tecnologías tradicionales. ✂️\n👉 Pregunta por esta máquina. Escríbenos."
   },
   {
    "clave": "t8722d",
    "titulo": "NEXIO T-8722D",
    "meta": "Brother · dos agujas",
    "dia": "30 nov",
-   "caption": "BROTHER NEXIO T-8722D\nTwin needle direct drive lock stitcher with large hook and thread trimmer, built for heavy materials. 550 W AC servo motor, 3,000 sti/min, 7 mm stitch length, needle breakage prevention while reverse sewing and switchable needle or lower feed. 🧵\n👉 Ask about this machine. Write to us."
+   "caption": "BROTHER NEXIO T-8722D\nTwin needle direct drive lock stitcher with large hook and thread trimmer, built for heavy materials. 550 W AC servo motor, 3,000 sti/min, 7 mm stitch length, needle breakage prevention while reverse sewing and switchable needle or lower feed. 🧵\n👉 Ask about this machine. Write to us.",
+   "publicado": true,
+   "traduccion": "BROTHER NEXIO T-8722D\nPespunte de dos agujas con transmisión directa, gancho grande y cortahilos, hecha para materiales pesados. Motor servo AC de 550 W, 3,000 puntadas por minuto, 7 mm de largo de puntada, prevención de quiebre de aguja al rematar en reversa y arrastre de aguja o inferior intercambiable. 🧵\n👉 Pregunta por esta máquina. Escríbenos."
   },
   {
    "clave": "lz2290",
    "titulo": "LZ-2290C",
    "meta": "Juki · zigzag",
    "dia": "27 nov",
-   "caption": "JUKI LZ-2290C\nSemi-dry head, digital zigzag stitch sewing system with rotary active tension — an even stitch throughout. Motor-driven feed, multi-layered portion detection, up to 5,000 sti/min, 8 mm zigzag width and 20 standard patterns. 🌀\n👉 Ask about this machine. Write to us."
+   "caption": "JUKI LZ-2290C\nSemi-dry head, digital zigzag stitch sewing system with rotary active tension — an even stitch throughout. Motor-driven feed, multi-layered portion detection, up to 5,000 sti/min, 8 mm zigzag width and 20 standard patterns. 🌀\n👉 Ask about this machine. Write to us.",
+   "publicado": true,
+   "traduccion": "JUKI LZ-2290C\nSistema de costura zigzag digital de cabezal semi-seco con tensión activa rotativa: puntada pareja de principio a fin. Avance por motor, detección de zonas de varias capas, hasta 5,000 puntadas por minuto, 8 mm de ancho de zigzag y 20 patrones estándar. 🌀\n👉 Pregunta por esta máquina. Escríbenos."
   },
   {
    "clave": "repuestos",
    "titulo": "Repuestos Genuinos",
    "meta": "49 marcas · inventario",
    "dia": "25 nov",
-   "caption": "REPUESTOS GENUINOS\nContamos con el inventario de repuestos genuinos más grande de Centroamérica, para todas las marcas que representamos, y con servicio técnico propio que mantiene su producción trabajando. 🔧\n👉 Habla con un asesor. ¡Te respondemos hoy!"
+   "caption": "REPUESTOS GENUINOS\nContamos con el inventario de repuestos genuinos más grande de Centroamérica, para todas las marcas que representamos, y con servicio técnico propio que mantiene su producción trabajando. 🔧\n👉 Habla con un asesor. ¡Te respondemos hoy!",
+   "publicado": true
   },
   {
    "clave": "w3500p",
    "titulo": "W3500P / W3600P",
    "meta": "Pegasus · collaretera DD",
    "dia": "23 nov",
-   "caption": "PEGASUS W3500P / W3600P\nOil barrier type interlock stitch machines — flat bed (W3500P) and cylinder bed (W3600P). Fully automatic, up to 6,000 sti/min, built for increased production efficiency, ease of operation and efficient maintenance. 20 models between both series. 🧵\n👉 Ask about a model. Write to us."
+   "caption": "PEGASUS W3500P / W3600P\nOil barrier type interlock stitch machines — flat bed (W3500P) and cylinder bed (W3600P). Fully automatic, up to 6,000 sti/min, built for increased production efficiency, ease of operation and efficient maintenance. 20 models between both series. 🧵\n👉 Ask about a model. Write to us.",
+   "publicado": true,
+   "traduccion": "PEGASUS W3500P / W3600P\nMáquinas de puntada interlock con barrera de aceite: cama plana (W3500P) y cama cilíndrica (W3600P). Totalmente automáticas, hasta 6,000 puntadas por minuto, hechas para más eficiencia de producción, facilidad de operación y mantenimiento eficiente. 20 modelos entre las dos series. 🧵\n👉 Pregunta por un modelo. Escríbenos."
   },
   {
    "clave": "lanzw",
@@ -77,7 +182,8 @@
    "meta": "Video · 34 s",
    "dia": "20 nov",
    "caption": "NUEVO SITIO WEB\nYa está en línea agenciajehandal.com: todo el equipo industrial de costura, corte y acabado, con la ficha técnica de cada máquina, nuestros servicios y los datos de contacto a un clic. 💻\n👉 Ingresa y conócelo: agenciajehandal.com",
-   "video": "video/lanzamiento-web.mp4"
+   "video": "video/lanzamiento-web.mp4",
+   "publicado": true
   }
  ]
 }

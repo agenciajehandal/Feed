@@ -98,12 +98,40 @@ for p in POSTS:
     if fuente:
         im = Image.open(os.path.join(ARTES, fuente)).convert("RGB")
         W, H = im.size
-        lado = min(W, H)
-        y = min(TOP, H - lado)
-        n, A[k] = uri(im.crop((0, y, lado, y + lado)).resize((360, 360), Image.LANCZOS), 82)
+        # la parrilla de Instagram es 4:5: un arte 1080x1350 entra completo,
+        # y una portada 9:16 se recorta a esa proporcion desde "top".
+        alto = int(round(W * 5.0 / 4.0))
+        if alto <= H:
+            # sin "top" el recorte va centrado, que es lo que hace Instagram
+            # con la portada de un Reel y aguanta un cambio de tamano del arte.
+            y = p["top"] if "top" in p else (H - alto) // 2
+            y = max(0, min(y, H - alto))
+            mini = im.crop((0, y, W, y + alto))
+        else:
+            ancho = int(round(H * 4.0 / 5.0))
+            x = max(0, (W - ancho) // 2)
+            mini = im.crop((x, 0, x + ancho, H))
+        n, A[k] = uri(mini.resize((360, 450), Image.LANCZOS), 82)
         kb_mini += n
-        n, A["big_" + k] = uri(im.resize((520, 650), Image.LANCZOS), 80)
+        # el reproductor es 9:16; el arte suelto y el carrusel son 4:5
+        grande = (405, 720) if "video" in p else (520, 650)
+        n, A["big_" + k] = uri(im.resize(grande, Image.LANCZOS), 80)
         kb_arte += n
+    elif "big_" + k in A:
+        # sin archivo fuente (el original se perdio): la miniatura 4:5 se saca
+        # del arte grande que ya esta guardado en assets.json.
+        im = Image.open(io.BytesIO(base64.b64decode(A["big_" + k].split(",", 1)[1]))).convert("RGB")
+        W, H = im.size
+        alto = int(round(W * 5.0 / 4.0))
+        if alto <= H:
+            y = max(0, min(int(H * 0.18), H - alto))
+            mini = im.crop((0, y, W, y + alto))
+        else:
+            ancho = int(round(H * 4.0 / 5.0))
+            x = max(0, (W - ancho) // 2)
+            mini = im.crop((x, 0, x + ancho, H))
+        n, A[k] = uri(mini.resize((360, 450), Image.LANCZOS), 82)
+        kb_mini += n
 
     if laminas:
         for i, fn in enumerate(laminas):
@@ -121,7 +149,6 @@ tiles, filas, articulos = [], [], []
 for i, p in enumerate(POSTS, 1):
     k, t = p["clave"], p["titulo"]
     cap = p["caption"] + PIE
-    oscura = luminancia(A[k]) < UMBRAL
 
     icono = IC["reel"] if "video" in p else (IC["pila"] if "carrusel" in p else "")
     tiles.append('<button class="tile" type="button" data-pos="%d" '
@@ -162,18 +189,33 @@ for i, p in enumerate(POSTS, 1):
            IC["heart"], IC["chat"], IC["send"], IC["save"],
            entidades(esc(c1)), entidades(esc(c2)), entidades(esc(larga(p["dia"])))))
 
-    chip = ('<span class="chip o">Oscuro</span>' if oscura
-            else '<span class="chip c">Claro</span>')
+    chips = ""
+    if "video" in p:
+        chips = '<span class="chip f">Video</span>'
+    elif "carrusel" in p:
+        chips = '<span class="chip f">Carrusel</span>'
+    if p.get("publicado"):
+        chips = '<span class="chip p">Publicado</span>' + chips
+
+    # la traduccion es para revisar: se ve en el panel, no va en el caption
+    trad = ""
+    if p.get("traduccion"):
+        trad = ('<div class="cap-bar trad"><span class="cap-lbl">Traducci&oacute;n</span>'
+                '<span class="cap-n">referencia, no se publica</span></div>'
+                '<p class="cap-tx trad">%s</p>' % entidades(esc(p["traduccion"])))
+
     filas.append(
-        '<li class="row" data-pos="%d"><button class="row-hd" type="button" '
+        '<li class="row%s" data-pos="%d"><button class="row-hd" type="button" '
         'aria-expanded="false" aria-controls="cap-%d"><span class="n">%02d</span>'
-        '<span class="t"><b>%s</b><span>%s<em>%s</em></span></span>%s%s</button>'
+        '<span class="t"><b>%s</b><span>%s<em>%s</em></span></span>'
+        '<span class="chips">%s</span>%s</button>'
         '<div class="cap" id="cap-%d" hidden><div class="cap-bar">'
         '<span class="cap-lbl">Caption</span><span class="cap-n">%d caracteres</span>'
         '<button class="cap-copy" type="button">Copiar</button></div>'
-        '<p class="cap-tx">%s</p></div></li>'
-        % (i, i, i, entidades(esc(t)), entidades(esc(p["meta"])), entidades(esc(p["dia"])),
-           chip, IC["caret"], i, len(cap), entidades(esc(cap))))
+        '<p class="cap-tx">%s</p>%s</div></li>'
+        % (" pub" if p.get("publicado") else "", i, i, i,
+           entidades(esc(t)), entidades(esc(p["meta"])), entidades(esc(p["dia"])),
+           chips, IC["caret"], i, len(cap), entidades(esc(cap)), trad))
 
 destacados = "".join(
     '<div class="hl-item"><div class="hl-ring"><img src="%s" alt=""></div><span>%s</span></div>'
@@ -196,9 +238,10 @@ html = re.sub(r'(<meta name="description" content=")[^"]*(")',
               lambda m: m.group(1) + entidades(esc(D["descripcion"])) + m.group(2), html, count=1)
 html = re.sub(r'(<meta property="og:description" content=")[^"]*(")',
               lambda m: m.group(1) + entidades(esc(D["descripcion"])) + m.group(2), html, count=1)
+n_pub = sum(1 for p in POSTS if p.get("publicado"))
 html = re.sub(r'<span class="lbl">[^<]*</span>',
-              '<span class="lbl">%d publicaciones en %d filas</span>' % (len(POSTS), n_filas),
-              html, count=1)
+              '<span class="lbl">%d publicaciones &middot; %d ya publicadas</span>'
+              % (len(POSTS), n_pub), html, count=1)
 
 salida = os.path.join(REPO, "index.html")
 io.open(salida, "w", encoding="utf-8").write(html)
