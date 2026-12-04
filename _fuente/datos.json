@@ -1,6 +1,6 @@
 {
- "sub": "Feed de noviembre y diciembre. Diecisiete publicaciones en la parrilla real de Instagram; toque cualquiera para abrirla.",
- "descripcion": "Las diecisiete publicaciones del feed de noviembre y diciembre, montadas en la parrilla real de Instagram, con su caption, su traducción y su fecha sugerida de publicación.",
+ "sub": "Feed de noviembre a enero. Dieciocho publicaciones en la parrilla real de Instagram; toque cualquiera para abrirla.",
+ "descripcion": "Las dieciocho publicaciones del feed de noviembre a enero, montadas en la parrilla real de Instagram, con su caption, su traducción y su fecha sugerida de publicación.",
  "highlights": [
   [
    "servicios",
@@ -21,6 +21,16 @@
  ],
  "pie": "\n📍 Choloma, Cortés, Honduras\n📞 +504 2617-8899\n✉️ sales@agenciajehandal.hn\n🌐 agenciajehandal.com",
  "posts": [
+  {
+   "clave": "repuestosvid",
+   "titulo": "Repuestos",
+   "meta": "Repuestos · video 0:14",
+   "dia": "4 ene",
+   "video": "video/repuestosvid.mp4",
+   "fuente": "cov_repuestosvid.jpg",
+   "caption": "INDUSTRIAL SPARE PARTS\nKeep your sewing machines running without downtime, with the largest inventory in Central America. Motors, hooks, bobbins, needles, attachments and sharpeners — genuine, with the manufacturer's warranty. 🔧\n👉 Ask for the part you need. Write to us.",
+   "traduccion": "REPUESTOS INDUSTRIALES\nPara que tus máquinas no paren, con el inventario más grande de Centroamérica. Motores, garfios, bobinas, agujas, aditamentos y afiladoras — genuinos, con la garantía del fabricante. 🔧\n👉 Pregunta por el repuesto que necesitas. Escríbenos."
+  },
   {
    "clave": "anionuevo",
    "titulo": "Feliz Año Nuevo",

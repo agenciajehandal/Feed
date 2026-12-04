@@ -71,9 +71,14 @@ def uri(im, calidad):
     return len(b.getvalue()), "data:image/webp;base64," + base64.b64encode(b.getvalue()).decode()
 
 
+def anio_de(mes):
+    """El feed arranca en noviembre: de enero en adelante ya es el ano siguiente."""
+    return ANIO if mes in ("nov", "dic") else ANIO + 1
+
+
 def larga(dia):
     n, mes = dia.split()
-    return "%s de %s de %d" % (n, MES[mes], ANIO)
+    return "%s de %s de %d" % (n, MES[mes], anio_de(mes))
 
 
 def luminancia(data_uri):
