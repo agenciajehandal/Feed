@@ -7,6 +7,8 @@ generador. Para cambiar algo del feed, se toca lo de aquí y se vuelve a generar
 python _fuente/build.py
 ```
 
+Lo compilado se publica en **https://contenidoajeh.netlify.app** con cada push a `main`.
+
 ## Qué hay aquí
 
 | Archivo | Qué es |
